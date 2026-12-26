@@ -6,8 +6,8 @@ import { MonoLabel } from "@/components/ui/mono-label";
 const CHIPS = [
   "Web apps",
   "Mobile apps",
-  "AI & automation",
-  "CRM & ERP",
+  "AI platform",
+  "SEO & AI CMO",
   "APIs & integrations",
   "Anything custom",
 ];
@@ -29,7 +29,7 @@ export function Hero() {
         </h1>
 
         <p className="mx-auto mt-6 max-w-[38ch] text-lead text-ink-60 text-balance">
-          MLForge Studio is a developer-led software company in Udumalpet. We build web and mobile apps, CRM, AI and automation — whatever your business needs.
+          MLForge Studio is a developer-led software company in Udumalpet. We build web and mobile apps, AI platforms, SEO automation — whatever your business needs.
         </p>
 
         <NovaButtonLink href="/support#contact" className="mt-8">

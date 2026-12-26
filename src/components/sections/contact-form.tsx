@@ -14,11 +14,14 @@ const FIELDS = [
   },
 ] as const;
 
+const FALLBACK_EMAIL = "thesenthil2105@gmail.com";
+
 /** Posts to /api/contact, which sends via Resend. */
 export function ContactForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
     "idle",
   );
+  const [mailto, setMailto] = useState("");
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -35,6 +38,11 @@ export function ContactForm() {
       if (!response.ok) throw new Error("Submit failed");
       setStatus("sent");
     } catch {
+      const { name, email, company, message } = data as Record<string, string>;
+      const body = `${message}\n\n${name}\n${email}\n${company}`;
+      setMailto(
+        `mailto:${FALLBACK_EMAIL}?subject=${encodeURIComponent(`Enquiry from ${name}`)}&body=${encodeURIComponent(body)}`,
+      );
       setStatus("error");
     }
   }
@@ -89,7 +97,11 @@ export function ContactForm() {
 
       {status === "error" && (
         <p role="alert" className="text-small text-[#b5651d]">
-          Something went wrong — try again, or call +91 81900 99614.
+          Something went wrong —{" "}
+          <a href={mailto} className="font-medium underline underline-offset-4">
+            send it by email instead
+          </a>
+          , or call +91 81900 99614.
         </p>
       )}
 

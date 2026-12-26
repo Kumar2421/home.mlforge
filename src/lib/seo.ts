@@ -44,7 +44,6 @@ export const SERVICE_KEYWORDS: readonly string[] = [
   "ERP software development",
   "billing and inventory software",
   "e-commerce website development",
-  "CRM software development",
   "AI automation company",
   "software development company India",
 ];

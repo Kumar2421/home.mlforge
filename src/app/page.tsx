@@ -18,7 +18,7 @@ export const metadata: Metadata = {
       "MLForge Studio — IT & Software Company in Udumalpet, Tamil Nadu | AI, Web & App Development",
   },
   description:
-    "MLForge Studio is a developer-led IT and software company in Udumalpet (Udumalaipettai), Pukkulam, Tamil Nadu. Custom software, web and mobile apps, CRM, AI and automation for businesses across India.",
+    "MLForge Studio is a developer-led IT and software company in Udumalpet (Udumalaipettai), Pukkulam, Tamil Nadu. Custom software, web and mobile apps, AI platforms, SEO automation for businesses across India.",
   alternates: { canonical: "/" },
 };
 

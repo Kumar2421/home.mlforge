@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 import {
-  CrmTableScreen,
+  AiPlatformScreen,
   LeadGenScreen,
   PanelMockup,
-  SocialAutomationScreen,
+  SeoCmoScreen,
 } from "@/components/dashboard-ui";
 import { Reveal } from "@/components/reveal";
 import { ButtonArrow } from "@/components/ui/nova-button";
@@ -17,12 +17,20 @@ const STEPS: {
   screen: ReactNode;
 }[] = [
   {
-    kicker: "CRM",
-    title: "Every deal, owner and account in one pipeline",
-    body: "A companies-and-deals CRM built on the open-source Twenty core, tailored to your pipeline stages and ownership rules — no seat-priced black box.",
-    panelTitle: "crm.mlforge.in",
-    href: "https://crm.mlforge.in",
-    screen: <CrmTableScreen />,
+    kicker: "AI platform",
+    title: "Train, evaluate and deploy models from one console",
+    body: "Retrieval, agents and forecasting on your own data, shipped with evaluation suites so you can see what works before release.",
+    panelTitle: "mlforge.in",
+    href: "https://mlforge.in",
+    screen: <AiPlatformScreen />,
+  },
+  {
+    kicker: "SEO & AI CMO",
+    title: "Hire an AI CMO for your search growth",
+    body: "Plan, write and publish content for SEO and GEO, then track how you show up in search results and AI answers.",
+    panelTitle: "marlo.mlforge.in",
+    href: "https://marlo.mlforge.in",
+    screen: <SeoCmoScreen />,
   },
   {
     kicker: "Lead generation",
@@ -31,14 +39,6 @@ const STEPS: {
     panelTitle: "lead.mlforge.in",
     href: "https://lead.mlforge.in",
     screen: <LeadGenScreen />,
-  },
-  {
-    kicker: "Social automation",
-    title: "Plan a week of posts once, publish everywhere",
-    body: "One queue schedules and publishes across every channel, with sync status tracked per account — built on the open-source Postiz core.",
-    panelTitle: "social.mlforge.in",
-    href: "https://social.mlforge.in",
-    screen: <SocialAutomationScreen />,
   },
 ];
 

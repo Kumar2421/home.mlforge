@@ -6,7 +6,7 @@ const SITE_URL = "https://home.mlforge.in";
 const DEFAULT_TITLE =
   "MLForge Studio — Custom software company in Udumalpet, Tamil Nadu";
 const DEFAULT_DESCRIPTION =
-  "MLForge Studio is a developer-led software company in Udumalpet, Tamil Nadu. We build custom software — web and mobile apps, CRM, AI and automation — for businesses across India.";
+  "MLForge Studio is a developer-led software company in Udumalpet, Tamil Nadu. We build custom software — web and mobile apps, AI platforms, SEO automation — for businesses across India.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -36,8 +36,8 @@ export const metadata: Metadata = {
   },
   keywords: [
     "AI Platform Development",
-    "Custom CRM Software",
-    "Social Automation",
+    "SEO automation",
+    "AI CMO",
     "Software Delivery Studio",
     "Tamil Nadu AI Studio",
     "Udumalpet Software Engineers",
@@ -46,7 +46,6 @@ export const metadata: Metadata = {
     "Enterprise AI Systems",
     "React Native developers India",
     "Next.js app agency",
-    "Lottery Agency CRM",
     "Udumalpet IT company",
     "AI company in Udumalpet",
     "Pukkulam IT company",
@@ -78,7 +77,7 @@ const ORGANIZATION_JSON_LD = {
  * search/maps.
  *
  * sameAs is reserved for profiles that ARE this same entity elsewhere
- * (social profiles) — product subdomains (crm./social./lottery./lead.) are
+ * (social profiles) — product subdomains (marlo./lead.) are
  * separate offerings, not identity duplicates, so they live in `makesOffer`
  * instead rather than diluting the sameAs signal.
  */
@@ -129,9 +128,8 @@ const LOCAL_BUSINESS_JSON_LD = {
     "https://maps.app.goo.gl/iW21V7h6SgrLgoNY8"
   ],
   "makesOffer": [
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CRM", "url": "https://crm.mlforge.in" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Social media automation", "url": "https://social.mlforge.in" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lottery agency CRM", "url": "https://lottery.mlforge.in" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI platform", "url": "https://mlforge.in" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO & AI CMO", "url": "https://marlo.mlforge.in" } },
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lead generation", "url": "https://lead.mlforge.in" } }
   ]
 };

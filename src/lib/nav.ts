@@ -5,24 +5,14 @@ export const SERVICES_NAV = [
     description: "Unified training and deployment for AI models",
   },
   {
-    label: "CRM",
-    href: "https://crm.mlforge.in",
-    description: "Open-source CRM, tailored to your pipeline",
-  },
-  {
-    label: "Social Automation",
-    href: "https://social.mlforge.in",
-    description: "Schedule and publish across every channel",
-  },
-  {
-    label: "Lottery Agency CRM",
-    href: "https://lottery.mlforge.in",
-    description: "Built for Lottery Agents and Retailers",
+    label: "SEO & AI CMO",
+    href: "https://marlo.mlforge.in",
+    description: "Hire an AI CMO for your SEO and GEO work",
   },
   {
     label: "Lead Management",
     href: "https://lead.mlforge.in",
-    description: "App, web and custom software development",
+    description: "Find, enrich and route new leads",
   },
 ] as const;
 

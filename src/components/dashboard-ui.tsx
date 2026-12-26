@@ -3,12 +3,9 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import {
-  Bell,
-  ChevronDown,
   Plus,
   Search,
   Sparkle,
-  Star,
 } from "@/components/icons";
 import {
   AppstoreOutlined,
@@ -67,87 +64,6 @@ export function PanelMockup({
         </span>
       </div>
       <div className="h-[360px] overflow-hidden">{children}</div>
-    </div>
-  );
-}
-
-/** CRM record table — companies view, Twenty-style. */
-const COMPANIES = [
-  { name: "Northwind Retail", owner: "A. Reyes", value: "$24,000", stage: "Won" },
-  { name: "Lakeside Robotics", owner: "M. Kwan", value: "$61,500", stage: "Proposal" },
-  { name: "Vertex Logistics", owner: "S. Dutta", value: "$9,200", stage: "Lost" },
-  { name: "Harbor & Finch", owner: "A. Reyes", value: "$38,000", stage: "Negotiation" },
-  { name: "Bluepeak Health", owner: "J. Novak", value: "$52,400", stage: "Won" },
-  { name: "Cedar Ridge Foods", owner: "M. Kwan", value: "$14,800", stage: "Qualifying" },
-];
-
-const STAGE_STYLE: Record<string, string> = {
-  Won: "bg-[#cfe9dc] text-[#12523a]",
-  Lost: "bg-ink-08 text-ink-56",
-  Proposal: "bg-brand-soft text-brand",
-  Negotiation: "bg-brand-soft text-brand",
-  Qualifying: "bg-ink-08 text-ink-60",
-};
-
-export function CrmTableScreen() {
-  return (
-    <div className="flex h-full flex-col bg-white text-ink">
-      <div className="flex items-center gap-3 border-b border-ink-08 px-4 py-2.5">
-        <span className="text-small font-medium">All companies</span>
-        <span className="rounded-pill bg-ink-08 px-2 py-0.5 font-mono text-[10px] text-ink-56">
-          {COMPANIES.length}
-        </span>
-        <span className="ml-auto flex items-center gap-1.5 rounded-pill border border-ink-08 px-2.5 py-1 text-[11px] text-ink-56">
-          <Plus className="size-3.5" />
-          New
-        </span>
-      </div>
-
-      <div className="grid grid-cols-[20px_1fr_88px_84px_96px] items-center gap-2 border-b border-ink-08 px-4 py-2 font-mono text-[10px] tracking-[0.06em] text-ink-56 uppercase">
-        <span className="size-3 rounded-[3px] border border-ink-08" />
-        <span className="flex items-center gap-1">
-          Company
-          <ChevronDown className="size-3" />
-        </span>
-        <span>Owner</span>
-        <span>Value</span>
-        <span>Stage</span>
-      </div>
-
-      <ul className="flex-1 overflow-hidden">
-        {COMPANIES.map((row, i) => (
-          <li
-            key={row.name}
-            className="grid grid-cols-[20px_1fr_88px_84px_96px] items-center gap-2 border-b border-ink-08 px-4 py-2.5"
-          >
-            <span
-              className={cn(
-                "size-3 rounded-[3px] border",
-                i === 0 ? "border-brand bg-brand" : "border-ink-08",
-              )}
-            />
-            <span className="flex items-center gap-2 truncate text-small font-medium">
-              <span className="grid size-6 shrink-0 place-items-center rounded-[6px] bg-brand-soft font-mono text-[9px] text-brand">
-                {row.name.slice(0, 2).toUpperCase()}
-              </span>
-              <span className="truncate">{row.name}</span>
-              {i === 0 && <Star className="size-3 shrink-0 text-[#e8a723]" />}
-            </span>
-            <span className="truncate text-[11px] text-ink-56">{row.owner}</span>
-            <span className="truncate font-mono text-[11px] tabular-nums">
-              {row.value}
-            </span>
-            <span
-              className={cn(
-                "w-fit rounded-pill px-2 py-0.5 font-mono text-[9px] tracking-[0.04em] uppercase",
-                STAGE_STYLE[row.stage],
-              )}
-            >
-              {row.stage}
-            </span>
-          </li>
-        ))}
-      </ul>
     </div>
   );
 }
@@ -268,94 +184,62 @@ export function LeadGenScreen() {
   );
 }
 
-/**
- * Social automation screen — a weekly calendar grid, structurally distinct
- * from the CRM table and the lead-gen card feed: day columns with post
- * chips slotted into them, not rows or cards.
- */
-const CHANNEL_DOT: Record<string, string> = {
-  Instagram: "bg-[#c23b8f]",
-  LinkedIn: "bg-[#1b6ac2]",
-  X: "bg-ink",
-};
+/** SEO & AI CMO screen — headline metrics over a content queue. Sample data. */
+const SEO_METRICS = [
+  { label: "Keywords tracked", value: "120" },
+  { label: "Drafts ready", value: "6" },
+  { label: "AI answer mentions", value: "14" },
+];
 
-const WEEK = ["Mon", "Tue", "Wed", "Thu", "Fri"];
+const SEO_QUEUE = [
+  { title: "Guide: choosing billing software", type: "SEO", status: "Published" },
+  { title: "Comparison: build or buy", type: "GEO", status: "Scheduled" },
+  { title: "FAQ: onboarding timelines", type: "GEO", status: "Draft" },
+  { title: "Checklist: site speed fixes", type: "SEO", status: "Draft" },
+];
 
-const CALENDAR: Record<string, { time: string; copy: string; channel: string }[]> = {
-  Mon: [
-    { time: "09:00", copy: "Faster onboarding flow", channel: "LinkedIn" },
-    { time: "13:30", copy: "Studio behind the scenes", channel: "Instagram" },
-  ],
-  Tue: [{ time: "10:00", copy: "3-week deployment case study", channel: "X" }],
-  Wed: [{ time: "08:00", copy: "Hiring: ML engineer", channel: "LinkedIn" }],
-  Thu: [],
-  Fri: [
-    { time: "11:00", copy: "Client launch recap", channel: "Instagram" },
-    { time: "16:00", copy: "Weekly build notes", channel: "X" },
-  ],
-};
-
-export function SocialAutomationScreen() {
+export function SeoCmoScreen() {
   return (
-    <div className="flex h-full flex-col bg-white text-ink">
+    <div aria-hidden="true" className="flex h-full flex-col bg-white text-ink">
       <div className="flex items-center gap-2 border-b border-ink-08 px-4 py-2.5">
         <Sparkle className="size-4 text-brand" />
         <span className="flex-1 truncate text-small font-medium">
-          This week
+          This week&rsquo;s plan
         </span>
-        <span className="flex items-center gap-2">
-          {Object.entries(CHANNEL_DOT).map(([name, dot]) => (
-            <span key={name} className="flex items-center gap-1">
-              <span className={cn("size-1.5 rounded-full", dot)} />
-              <span className="font-mono text-[9px] text-ink-56">{name}</span>
-            </span>
-          ))}
+        <span className="rounded-pill bg-brand-soft px-2 py-0.5 font-mono text-[9px] text-brand">
+          AI CMO
         </span>
       </div>
 
-      <div className="grid flex-1 grid-cols-5 divide-x divide-ink-08 overflow-hidden">
-        {WEEK.map((day) => (
-          <div key={day} className="flex flex-col">
-            <span className="border-b border-ink-08 py-1.5 text-center font-mono text-[9px] tracking-[0.06em] text-ink-56 uppercase">
-              {day}
+      <div className="grid grid-cols-3 divide-x divide-ink-08 border-b border-ink-08">
+        {SEO_METRICS.map((metric) => (
+          <div key={metric.label} className="min-w-0 px-4 py-3">
+            <span className="block truncate font-mono text-[9px] text-ink-56">
+              {metric.label}
             </span>
-            <div className="flex flex-1 flex-col gap-1.5 p-1.5">
-              {CALENDAR[day].map((post) => (
-                <span
-                  key={post.time}
-                  className="rounded-[6px] border border-ink-08 bg-surface p-1.5"
-                >
-                  <span className="flex items-center gap-1">
-                    <span
-                      className={cn(
-                        "size-1.5 shrink-0 rounded-full",
-                        CHANNEL_DOT[post.channel],
-                      )}
-                    />
-                    <span className="font-mono text-[8px] text-ink-56">
-                      {post.time}
-                    </span>
-                  </span>
-                  <span className="mt-1 block text-[9.5px] leading-tight text-ink">
-                    {post.copy}
-                  </span>
-                </span>
-              ))}
-            </div>
+            <span className="mt-1 block text-lead font-medium tabular-nums">
+              {metric.value}
+            </span>
           </div>
         ))}
       </div>
 
-      <div className="flex items-center gap-2 border-t border-ink-08 px-4 py-2">
-        <Bell className="size-3.5 text-ink-56" />
-        <span className="font-mono text-[10px] text-ink-56">
-          Queue synced across 3 channels
-        </span>
-        <span className="ml-auto inline-flex items-center gap-1.5 rounded-pill bg-brand px-2.5 py-1 text-[10px] font-medium text-white">
-          <Plus className="size-3" />
-          New post
-        </span>
-      </div>
+      <ul className="flex-1 overflow-hidden">
+        {SEO_QUEUE.map((item) => (
+          <li
+            key={item.title}
+            className="flex items-center gap-3 border-b border-ink-08 px-4 py-3"
+          >
+            <span className="rounded-[6px] bg-surface px-1.5 py-0.5 font-mono text-[9px] text-ink-56">
+              {item.type}
+            </span>
+            <span className="flex-1 truncate text-small">{item.title}</span>
+            <span className="font-mono text-[9px] text-brand uppercase">
+              {item.status}
+            </span>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
@@ -391,7 +275,7 @@ const RUN_HISTORY = [
 
 export function AiPlatformScreen() {
   return (
-    <div className="flex h-full flex-col bg-white text-ink">
+    <div aria-hidden="true" className="flex h-full flex-col bg-white text-ink">
       {/* Top bar: breadcrumb + tabs */}
       <div className="flex items-center gap-1.5 border-b border-ink-08 px-3 py-1.5 font-mono text-[9px] text-ink-56">
         <span className="font-medium text-ink">MLForge</span>

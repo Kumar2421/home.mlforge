@@ -3,9 +3,7 @@ import {
   Sparkle,
   Grid,
   Phone,
-  BarChart,
   Workflow,
-  Bell,
   TrendUp,
 } from "@/components/icons";
 import { Reveal } from "@/components/reveal";
@@ -18,14 +16,9 @@ const SERVICES: { icon: ReactNode; title: string; body: string }[] = [
     body: "Train, evaluate and deploy your own models from one console — retrieval, agents and forecasting shipped with evaluation suites, not demos.",
   },
   {
-    icon: <Workflow className="size-5" />,
-    title: "CRM",
-    body: "A companies-and-deals CRM built on the open-source Twenty core, tailored to your pipeline stages and ownership rules.",
-  },
-  {
-    icon: <Bell className="size-5" />,
-    title: " seo & geo automation",
-    body: "Plan, schedule and publish across every channel from one queue, with sync status tracked per account.",
+    icon: <TrendUp className="size-5" />,
+    title: "SEO & AI CMO",
+    body: "An AI CMO for SEO and GEO — plan, write and publish content, then track how you show up in search and AI answers.",
   },
   {
     icon: <Grid className="size-5" />,
@@ -38,14 +31,9 @@ const SERVICES: { icon: ReactNode; title: string; body: string }[] = [
     body: "iOS, Android and marketing sites built to ship — not just prototype — for field teams and customers alike.",
   },
   {
-    icon: <BarChart className="size-5" />,
+    icon: <Workflow className="size-5" />,
     title: "AI automation & integration",
     body: "Connecting the systems that already run your business, so manual handoffs stop being the bottleneck.",
-  },
-  {
-    icon: <TrendUp className="size-5" />,
-    title: "Lottery agency CRM",
-    body: "A dedicated CRM for lottery agencies — ticket sales, agent commissions and payouts tracked in one system.",
   },
   {
     icon: <Sparkle className="size-5" />,

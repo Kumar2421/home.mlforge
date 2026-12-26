@@ -12,8 +12,8 @@ const TABS = [
     body: "AI that answers from your own documents, automates routine work and forecasts demand — trained and deployed from one console.",
   },
   {
-    title: "CRM & social automation",
-    body: "A CRM for your deals and a scheduling queue for every social channel, both tailored to how your team actually sells.",
+    title: "SEO & AI CMO",
+    body: "An AI CMO that plans, writes and tracks your SEO and GEO work, so you are found in search and in AI answers.",
   },
   {
     title: "Custom software",

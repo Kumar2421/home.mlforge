@@ -13,7 +13,7 @@ export function Statement() {
           </MonoLabel>
 
           <h2 className="mx-auto mt-6 max-w-[26ch] text-h2 text-balance">
-            Messaging, social, dispatch, maps — one team ships whatever the
+            AI, SEO, dispatch, maps — one team ships whatever the
             product needs.
           </h2>
 
