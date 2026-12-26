@@ -8,7 +8,7 @@ import { AREA_KEYWORDS, SERVICE_AREAS, SERVICE_KEYWORDS } from "@/lib/seo";
 
 const TITLE = "IT Company in Udumalpet (Udumalaipettai), Tamil Nadu";
 const DESCRIPTION =
-  "MLForge Studio is a software and IT company in Udumalpet (Udumalaipettai), Pukkulam, Tamil Nadu — AI, custom software, web and app development, CRM and social media automation.";
+  "MLForge Studio is a software and IT company in Udumalpet (Udumalaipettai), Pukkulam, Tamil Nadu — AI platforms, custom software, web and app development, SEO and AI CMO.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -43,12 +43,12 @@ const SERVICES = [
     body: "AI that works from your own data, and automation that removes repetitive manual work.",
   },
   {
-    title: "CRM and lead management",
-    body: "Open-source CRM and lead tracking tailored to your sales pipeline.",
+    title: "Lead generation",
+    body: "Find, enrich and route new leads for your sales team.",
   },
   {
-    title: "Social media automation",
-    body: "Schedule and publish across every channel from one place.",
+    title: "SEO & AI CMO",
+    body: "An AI CMO for SEO and GEO, so you are found in search and in AI answers.",
   },
   {
     title: "Something else?",
@@ -76,8 +76,9 @@ export default function UdumalpetPage() {
             </h1>
             <p className="mx-auto mt-5 max-w-[52ch] text-lead text-ink-60">
               MLForge Studio is a software and AI company based in Pukkulam,
-              Udumalpet (Udumalaipettai), Tamil Nadu. We design, build and run
-              software for businesses locally and across India.
+              Udumalpet (Udumalaipettai), Tamil Nadu. If you are comparing IT
+              companies in Udumalpet, we design, build and run software for
+              businesses locally and across India.
             </p>
           </div>
         </section>

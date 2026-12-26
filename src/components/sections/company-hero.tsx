@@ -54,7 +54,7 @@ export function CompanyHero() {
         <div className="mt-20 grid items-start gap-8 md:grid-cols-2">
           <Reveal as="p" className="max-w-[424px] text-body text-ink-60">
             MLForge Studio is a developer-led software company. We build web and
-            mobile apps, CRM, AI and automation — whatever the business needs —
+            mobile apps, AI platforms and SEO automation — whatever the business needs —
             and work inside your existing tools and processes. We&apos;re based
             in Pukkulam, Udumalpet, and work with teams across Tamil Nadu and
             remotely across India.

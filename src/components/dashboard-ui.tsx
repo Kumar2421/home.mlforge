@@ -101,8 +101,8 @@ const SIGNALS = [
     company: "Verdant Apparel",
     meta: "Retail · 31 staff",
     severity: "cool",
-    finding: "Hiring 4 roles, no CRM detected",
-    evidence: "Job board postings found; no CRM footprint on their stack.",
+    finding: "Hiring 4 roles, no careers page",
+    evidence: "Job board postings found; nowhere to apply on their own site.",
   },
 ];
 
@@ -467,8 +467,8 @@ const LEADGEN_SIGNALS = [
     company: "Verdant Apparel",
     meta: "Retail · 31 staff",
     severity: "cool",
-    finding: "Hiring 4 roles, no CRM detected",
-    evidence: "Job board postings found; no CRM footprint on their stack.",
+    finding: "Hiring 4 roles, no careers page",
+    evidence: "Job board postings found; nowhere to apply on their own site.",
   },
 ];
 

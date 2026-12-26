@@ -20,7 +20,7 @@ const SECTIONS = [
   },
   {
     heading: "Services",
-    body: "MLForge Studio provides software and AI development services, including but not limited to an AI platform, CRM, social media automation, and custom software development. The specific scope, deliverables and fees for any engagement are set out in a separate signed agreement, which takes precedence over this general page.",
+    body: "MLForge Studio provides software and AI development services, including but not limited to an AI platform, SEO and AI CMO, lead generation, and custom software development. The specific scope, deliverables and fees for any engagement are set out in a separate signed agreement, which takes precedence over this general page.",
   },
   {
     heading: "Acceptable use",

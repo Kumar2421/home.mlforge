@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { WhatsAppButton } from "@/components/whatsapp-button";
 import { AREA_KEYWORDS, AREA_NAMES, SERVICE_KEYWORDS } from "@/lib/seo";
 
 const SITE_URL = "https://home.mlforge.in";
@@ -176,6 +177,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(LOCAL_BUSINESS_JSON_LD) }}
         />
         {children}
+        <WhatsAppButton />
       </body>
     </html>
   );

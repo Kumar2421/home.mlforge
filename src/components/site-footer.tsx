@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { NovaLogo } from "@/components/icons";
 import { NovaButtonLink } from "@/components/ui/nova-button";
-import { CONTACT_HREF } from "@/lib/nav";
+import { BLOG_HREF, CONTACT_HREF } from "@/lib/nav";
 
 const COLUMNS: {
   heading: string;
@@ -20,7 +20,7 @@ const COLUMNS: {
   {
     heading: "Resources",
     links: [
-      { label: "Blog", href: "/category/all" },
+      { label: "Blog", href: BLOG_HREF },
       { label: "Support", href: "/support" },
       { label: "Locations", href: "/support#locations" },
       { label: "IT Company in Udumalpet", href: "/udumalpet" },

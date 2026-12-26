@@ -12,7 +12,7 @@ const SOLUTIONS = [
   },
   {
     title: "Systems integration & automation",
-    body: "Most \"custom software\" requests are really integration requests in disguise — two systems that don't talk to each other, or a manual step someone repeats every day. We connect the tools you already run (CRM, billing, support, internal databases) so information moves on its own, and we automate the repetitive steps in between. The goal is fewer handoffs, not a bigger stack.",
+    body: "Most \"custom software\" requests are really integration requests in disguise — two systems that don't talk to each other, or a manual step someone repeats every day. We connect the tools you already run (sales, billing, support, internal databases) so information moves on its own, and we automate the repetitive steps in between. The goal is fewer handoffs, not a bigger stack.",
   },
 ];
 
@@ -31,9 +31,9 @@ export function CompanySolutions() {
           </h2>
 
           <p className="mt-6 max-w-[64ch] text-body text-ink-60">
-            Software solutions is the broadest of MLForge Studio&apos;s four
-            services — everything that isn&apos;t the AI platform, the CRM or
-            social automation, but still needs to be built, shipped and kept
+            Software solutions is the broadest of MLForge Studio&apos;s
+            services — everything that isn&apos;t the AI platform or the SEO &amp;
+            AI CMO, but still needs to be built, shipped and kept
             running. It covers three kinds of work in practice.
           </p>
         </Reveal>

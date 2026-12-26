@@ -213,7 +213,7 @@ function PlaneGlyph() {
  */
 const SYSTEMS = [
   { name: "Production database", kind: "Postgres", mark: "DB" },
-  { name: "Customer records", kind: "Internal CRM", mark: "CR" },
+  { name: "Customer records", kind: "Internal tool", mark: "CR" },
   { name: "Document store", kind: "Object storage", mark: "DS" },
   { name: "Identity provider", kind: "SSO", mark: "ID" },
   { name: "Data warehouse", kind: "Analytics", mark: "DW" },
